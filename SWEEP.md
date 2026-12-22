@@ -9,7 +9,7 @@ Run on the 1st of each month. Goal: bring every dataset up to the end of the pre
 - If a Ukrainian figure is unavoidable, show it next to a non-Ukrainian figure.
 - **Exclude** purported Russian data whose provenance runs through Ukrainian intelligence (e.g. HUR-released "Kremlin" documents).
 - **Exclude** The Economist's casualty model in all forms.
-- **Hold** the leaked Rosstat register (rosstat-leaks.com) until the raw data is available to verify; do not add its figures from summaries.
+- **Hold** the leaked Rosstat register (rosstat-leaks.com) until the raw data is available to verify; do not add its figures from summaries. This includes figures built on it: Mediazona's named count from 18 December 2026 (matched against the leak; the page holds the 6 November figure of 286,000), Meduza/Mediazona estimates using it, and official totals that appear to repeat them.
 - Every new figure needs a URL where it was seen. Never estimate a missing month.
 
 ## 1. Automatic data
@@ -18,7 +18,7 @@ Run on the 1st of each month. Goal: bring every dataset up to the end of the pre
 .venv/bin/python build.py
 ```
 
-Fetches the General Staff series, Open-Meteo weather and DeepState flows, and rebuilds `docs/`.
+Fetches the General Staff series, Open-Meteo weather and DeepState flows, and rebuilds `docs/`. Then run `.venv/bin/python collect_counts.py` to refresh the Oryx and LostArmour counts.
 
 ## 2. Hand-maintained data (`data/static/`)
 

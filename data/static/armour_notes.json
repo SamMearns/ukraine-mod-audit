@@ -47,12 +47,18 @@
    "title": "Trucks surge, a brief return of tanks",
    "nums": "Vehicles 12,900–13,900 a month (+85%, +51%) · tanks +104% in July",
    "text": "Vehicle claims quadrupled from 2025 as drones reached further behind the line. The July tank spike lines up with the Kostiantynivka assault, when IISS notes Russia still made occasional mechanised pushes in poor visibility."
+  },
+  {
+   "when": "November 2026",
+   "title": "Armour claims double, verification doesn't",
+   "nums": "514 armoured vehicles claimed (+97%) · personnel 68,173, a record",
+   "text": "ISW records repeated mechanised assaults near Dobropillia, using snow and poor visibility. The largest reported was 3 tanks, 3 infantry carriers and about 10 light vehicles, not enough on its own to explain the jump. Between 9 November and 22 December Ukraine claimed 885 more armoured vehicles; Oryx added 43, though its checks lag."
   }
  ],
  "standout": [
   {
    "title": "Russia swapped armour for people.",
-   "text": "Claimed personnel losses per armoured vehicle rose from 12 in 2022 to about 30 in 2023–24 and over 100 from mid-2025, reaching 247 in October 2026. IISS, RUSI and Russian independent media all document the same shift: by 2025 assaults were made by groups of two to five men, and armoured attacks had become 'nearly impossible'.",
+   "text": "Claimed personnel losses per armoured vehicle rose from 12 in 2022 to about 30 in 2023–24 and over 100 from mid-2025, reaching 247 in October 2026 before falling to 133 in November as armour claims doubled. IISS, RUSI and Russian independent media all document the same shift: by 2025 assaults were made by groups of two to five men, and armoured attacks had become 'nearly impossible'.",
    "src": "IISS, Apr 2026 · RUSI, Oct 2025 · iStories, Sep 2025 · Meduza, May 2026"
   },
   {
@@ -67,18 +73,18 @@
   },
   {
    "title": "Tank and armour claims ran a steady 2–3 times the photo-verified count, until 2026.",
-   "text": "From 2022 to 2025 Ukraine's tank claims stayed between 1.9 and 2.8 times Oryx's verified total, a gap Re:Russia called implausible in January 2025. In 2026 the yearly gap jumped to 6.5 times for tanks and 7.4 for all armour. Oryx's volunteers have slowed and its page hit a size limit in May 2026, so part of the gap is verification. Part may be inflation.",
+   "text": "From 2022 to 2025 Ukraine's tank claims stayed between 1.9 and 2.8 times Oryx's verified total, a gap Re:Russia called implausible in January 2025. In 2026 the yearly gap jumped to 6.8 times for tanks and 8.8 for all armour. Oryx's volunteers have slowed and its page hit a size limit in May 2026, so part of the gap is verification. Part may be inflation.",
    "src": "Oryx · Re:Russia, Jan 2025 · The Insider, May 2026 · CIT, Oct 2023"
   },
   {
    "title": "Artillery claims have left any verifiable range.",
-   "text": "Ukraine claims 54,000 Russian artillery systems destroyed. Oryx has verified about 2,300. The yearly gap has grown from 10 times in 2023 to 68 times in 2026. Satellite counts found about 9,700 guns in Russian storage in early 2024. Ukrainian analysts themselves told RUSI that only about half of claimed drone kills of Russian artillery are real destructions.",
+   "text": "Ukraine claims 56,000 Russian artillery systems destroyed. Oryx has verified about 2,360. The yearly gap has grown from 10 times in 2023 to 67 times in 2026. Satellite counts found about 9,700 guns in Russian storage in early 2024. Ukrainian analysts themselves told RUSI that only about half of claimed drone kills of Russian artillery are real destructions.",
    "src": "Oryx · Defence24 (IISS baseline), Apr 2024 · RUSI, Oct 2025"
   },
   {
    "title": "Russia's tank reserve is running down, but it is being held back as well as used up.",
-   "text": "Tanks in open storage fell from 7,342 before the war to 3,517 at the end of 2024 and about 2,088 in June 2026, with perhaps 850 usable. New production is roughly 150–300 a year. IISS warned in February 2025 that Russia lacked tanks for armour-led offensives beyond early 2026. Russia changed tactics instead, and in 2026 began refilling storage bases with new T-90Ms and refurbished T-72s.",
-   "src": "Re:Russia, Jan 2025 · Global Defense Corp (Jompy), Jun 2026 · IISS, Feb 2025 · Novaya Gazeta Europe, Oct 2026"
+   "text": "Tanks in open storage fell from 7,342 before the war to 3,517 at the end of 2024 and about 2,088 in June 2026, with perhaps 850 usable. New production is roughly 150–300 a year. IISS warned in February 2025 that Russia lacked tanks for armour-led offensives beyond early 2026. Russia changed tactics instead, and in 2026 began refilling storage bases with new T-90Ms and refurbished T-72s. By December, satellite images showed the Topchikha base, nearly empty in 2024, full again.",
+   "src": "Re:Russia, Jan 2025 · Global Defense Corp (Jompy), Jun 2026 · IISS, Feb 2025 · Novaya Gazeta Europe, Oct 2026 · RFE/RL, Dec 2026"
   },
   {
    "title": "Drones did most of the killing.",
@@ -87,7 +93,7 @@
   },
   {
    "title": "The vehicle count is a different kind of number.",
-   "text": "Ukraine claims 172,000 Russian vehicles and fuel tankers, about 13,000 a month in 2026. Oryx has verified about 4,700 trucks. Russia now moves supplies on motorbikes, buggies and civilian cars, which Ukraine's count appears to include and Oryx rarely logs, so the two are not like for like.",
+   "text": "Ukraine claims 193,000 Russian vehicles and fuel tankers, 14,000 in November 2026 alone. Oryx has verified about 4,700 trucks. Russia now moves supplies on motorbikes, buggies and civilian cars, which Ukraine's count appears to include and Oryx rarely logs, so the two are not like for like.",
    "src": "Calculated from General Staff claims and Oryx"
   },
   {

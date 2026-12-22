@@ -235,6 +235,11 @@ def main():
         "cur_rate": f"{cur.mean():,.0f}", "cur_proj": f"{round(cur.mean() * days_in, -3):,.0f}",
         "total_m": f"{data['total'] / 1e6:.1f} million",
     }
+    data["figs"]["recruit_span"] = data["recruit26"]["label"].replace("–", " to ")
+    ox = data["armour"].get("oryx")
+    if ox:
+        base = next(o for o in ox if o["date"] == "2026-01-02")
+        data["figs"]["art26"] = f"{(ox[-1]['ua_art'] - base['ua_art']) / (ox[-1]['art'] - base['art']):.0f}"
 
     OUT.mkdir(exist_ok=True)
     html = (ROOT / "template.html").read_text().replace("/*__DATA__*/", json.dumps(data))

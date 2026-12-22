@@ -526,5 +526,27 @@
   "url": "https://thedailybeast.com/russia-fsb-accused-defense-ministry-of-hiding-casualty-numbers-us-intel-leak-says",
   "floor": false,
   "via_ua": false
+ },
+ {
+  "camp": "west",
+  "source": "UK MI6 chief",
+  "date": "2026-12-05",
+  "fig": 1600000,
+  "counted": "cas",
+  "what": "killed + wounded ('more than')",
+  "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+  "floor": false,
+  "via_ua": false
+ },
+ {
+  "camp": "west",
+  "source": "UK MI6 chief",
+  "date": "2026-12-05",
+  "fig": 600000,
+  "counted": "dead",
+  "what": "killed ('more than')",
+  "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+  "floor": false,
+  "via_ua": false
  }
 ]

@@ -31,3 +31,10 @@
 ## 2026-11-09
 
 - Armour vs Manpower: new section 05, Ukraine's armour losses from LostArmour (pro-Russian, photo-based) overlaid on Russia's (claimed and Oryx-verified), with yearly exchange ratios and a cross-check against Oryx's count of Ukrainian losses.
+
+## 2026-12-22
+
+- Data to 22 Dec 2026: General Staff total 1,700,473; November record 68,173; Oryx (Russia and Ukraine) and LostArmour re-collected (new script collect_counts.py).
+- Added: ISW/AFP November territory (+20 km2), MI6 estimate, Kluge and Medvedev recruitment figures, ministry drone counts for full October (41,000+) and November (51,000+), Dobropillia assault.
+- Findings moved: the drone-verified count now rises with the headline total (the earlier "flat at 30,000" argument is withdrawn); claims now exceed even official Russian recruitment.
+- Held out: Rosstat-leak-derived figures (Mediazona 300,131; Meduza/Mediazona 700,000; CIA 700,000 of unstated basis; NATO 700,000).
