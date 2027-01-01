@@ -138,8 +138,13 @@ def main():
     a["rel"] = a.daily / a.daily.rolling(29, center=True, min_periods=15).median()
     data["weather"] = weather_bins(a)
 
+    # A month only days old is not a "current month": report the one just ended
+    partial = 7 <= asof.day < calendar.monthrange(asof.year, asof.month)[1]
+    report = asof if asof.day >= 7 else asof.replace(day=1) - pd.Timedelta(days=1)
+    upto = daily[:report.replace(day=calendar.monthrange(report.year, report.month)[1])]
+
     # Monthly, joined with DeepState comparison flows
-    m = daily.resample("MS").agg(["sum", "mean", "std"])
+    m = upto.resample("MS").agg(["sum", "mean", "std"])
     m["cv"] = m["std"] / m["mean"]
     data["monthly_all"] = [[i.strftime("%Y-%m"), int(r["sum"]), round(r["mean"]), round(r.cv, 3)] for i, r in m.iterrows()]
     ds = pd.read_csv(RAW / "deepstate.csv")
@@ -213,6 +218,7 @@ def main():
         data["armour"]["oryx"] = rows
     if (STATIC / "lostarmour_monthly.csv").exists():
         la = pd.read_csv(STATIC / "lostarmour_monthly.csv")
+        la = la[la.month < asof.strftime("%Y-%m")]
         data["armour"]["la"] = [[r.month, int(r.armour), int(r.mraps), int(r.auto), int(r.artd), int(r.mdst)] for r in la.itertuples()]
     if (STATIC / "oryx_ua.json").exists():
         data["armour"]["oryx_ua"] = json.load(open(STATIC / "oryx_ua.json"))
@@ -223,15 +229,15 @@ def main():
     sg = lambda v: ("−" if v < 0 else "+") + f"{abs(v):.2f}"
     x = a[["precipitation_sum", "rel"]].dropna()
     nxt = a.assign(rn=a.rel.shift(-1))[["precipitation_sum", "rn"]].dropna()
-    cur = daily[asof.strftime("%Y-%m")]
-    days_in = calendar.monthrange(asof.year, asof.month)[1]
+    cur = daily[report.strftime("%Y-%m")]
+    days_in = calendar.monthrange(report.year, report.month)[1]
     data["figs"] = {
         "ndays": f"{len(daily):,}", "nround": f"{int((daily.astype(int) % 10 == 0).sum()):,}", "nwx": f"{len(x):,}",
         "rho_precip": sg(data["weather"]["rho"]["precip"][0]), "rho_snow": sg(data["weather"]["rho"]["snow"][0]),
         "rho_temp": sg(data["weather"]["rho"]["temp"][0]), "rho_cloud": sg(data["weather"]["rho"]["cloud"][0]),
         "rho_wind": sg(data["weather"]["rho"]["wind"][0]),
         "rho_next": ("−" if stats.spearmanr(nxt.iloc[:, 0], nxt.iloc[:, 1])[0] < 0 else "+") + f"{abs(stats.spearmanr(nxt.iloc[:, 0], nxt.iloc[:, 1])[0]):.3f}",
-        "cur_month": asof.strftime("%B"), "cur_span": f"1–{asof.day} {asof:%B}", "cur_sum": f"{int(cur.sum()):,}",
+        "partial": partial, "cur_month": report.strftime("%B"), "cur_year": str(report.year), "cur_span": f"1–{asof.day if partial else days_in} {report:%B}", "cur_sum": f"{int(cur.sum()):,}",
         "cur_rate": f"{cur.mean():,.0f}", "cur_proj": f"{round(cur.mean() * days_in, -3):,.0f}",
         "total_m": f"{data['total'] / 1e6:.1f} million",
     }

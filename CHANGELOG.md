@@ -38,3 +38,13 @@
 - Added: ISW/AFP November territory (+20 km2), MI6 estimate, Kluge and Medvedev recruitment figures, ministry drone counts for full October (41,000+) and November (51,000+), Dobropillia assault.
 - Findings moved: the drone-verified count now rises with the headline total (the earlier "flat at 30,000" argument is withdrawn); claims now exceed even official Russian recruitment.
 - Held out: Rosstat-leak-derived figures (Mediazona 300,131; Meduza/Mediazona 700,000; CIA 700,000 of unstated basis; NATO 700,000).
+
+## 2027-01-01
+
+- Data to 1 Jan 2027 (bulletin date): General Staff total 1,715,836; December 58,734, down 14% on November. Oryx (Russia and Ukraine) and LostArmour re-collected.
+- Added: 2026 net territory under 70 km2 (AFP/ISW to 30 Dec), Kluge force size (703,000-725,000 to mid-2026), Belousov recruitment (400,000+), General Staff 2026 year figure (506,000) to Test 8, December armour rise on the armour tab.
+- build.py: a month only days old is no longer treated as the current month (charts and quoted figures report the month just ended).
+- Verdicts: none moved. Judgement C stays a realistic possibility.
+- Not available: AFP monthly ISW figure for December (isw.csv has no 2026-12 row); ministry drone count for December.
+- Held out: Mediazona 300,131 and Meduza/Mediazona 720,000 (Rosstat leak); Rutte 700,000 dead (7 Dec, no stated basis).
+- Next sweep: New Year truce (ends 1 Jan) and Orthodox Christmas truce (6-8 Jan) for battles.csv.
